@@ -176,7 +176,6 @@
     (ok paper-id)
   )
 )
-
 ;; Add co-author to a paper
 (define-public (add-coauthor 
   (paper-id uint)
