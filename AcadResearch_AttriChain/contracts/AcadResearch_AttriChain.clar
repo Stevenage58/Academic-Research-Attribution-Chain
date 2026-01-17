@@ -310,7 +310,6 @@
     )
   )
 )
-
 ;; Verify reviewer
 (define-public (verify-reviewer (reviewer principal))
   (let
