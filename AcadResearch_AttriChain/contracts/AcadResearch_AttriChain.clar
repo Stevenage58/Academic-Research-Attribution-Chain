@@ -129,7 +129,6 @@
 )
 
 ;; Public Functions
-
 ;; Register a new research paper
 (define-public (publish-paper 
   (title (string-ascii 256))
