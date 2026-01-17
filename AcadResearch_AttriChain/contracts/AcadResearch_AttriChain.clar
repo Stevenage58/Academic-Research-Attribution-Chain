@@ -55,7 +55,6 @@
   { citing-paper: uint, cited-paper: uint }
   { citation-id: uint }
 )
-
 ;; Peer reviews
 (define-map peer-reviews
   { review-id: uint }
